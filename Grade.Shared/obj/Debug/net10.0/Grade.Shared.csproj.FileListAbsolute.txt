@@ -1,0 +1,11 @@
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\bin\Debug\net10.0\Grade.Shared.deps.json
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\bin\Debug\net10.0\Grade.Shared.dll
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\bin\Debug\net10.0\Grade.Shared.pdb
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\obj\Debug\net10.0\Grade.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\obj\Debug\net10.0\Grade.Shared.AssemblyInfoInputs.cache
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\obj\Debug\net10.0\Grade.Shared.AssemblyInfo.cs
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\obj\Debug\net10.0\Grade.Shared.csproj.CoreCompileInputs.cache
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\obj\Debug\net10.0\Grade.Shared.dll
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\obj\Debug\net10.0\refint\Grade.Shared.dll
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\obj\Debug\net10.0\Grade.Shared.pdb
+D:\IndianHills\Term7\AdvancedCSharp\Unit 2_5\GradeSolution\Grade.Shared\obj\Debug\net10.0\ref\Grade.Shared.dll

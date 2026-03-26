@@ -1,0 +1,21 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<h1>Grade Calculator</h1>
+
+<form method="post">
+    <input type="number" asp-for="Percentage" placeholder="Enter percentage" />
+    <button type="submit">Get Grade</button>
+</form>
+
+@if (Model.Result != null)
+{
+    <div>
+        <h2>Result</h2>
+        <p>Percentage: @Model.Result.Percentage</p>
+        <p>Letter Grade: @Model.Result.LetterGrade</p>
+    </div>
+}

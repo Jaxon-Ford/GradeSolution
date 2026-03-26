@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Grade.API/Grade.API.csproj" />
+  <Project Path="Grade.Shared/Grade.Shared.csproj" />
+  <Project Path="Grade.Web/Grade.Web.csproj" />
+</Solution>

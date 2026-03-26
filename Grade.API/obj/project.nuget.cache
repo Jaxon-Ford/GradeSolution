@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "RWV7JhyIrkE=",
+  "success": true,
+  "projectFilePath": "D:\\IndianHills\\Term7\\AdvancedCSharp\\Unit 2_5\\GradeSolution\\Grade.API\\Grade.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fordj\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\fordj\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
